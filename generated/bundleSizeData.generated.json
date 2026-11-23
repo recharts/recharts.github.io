@@ -1,55 +1,55 @@
 {
   "treemap": {
     "examplePath": "www/src/views/IndexView/IndexLineChart.tsx",
-    "totalSize": 1014092,
-    "totalSizeLabel": "990.32 KB",
+    "totalSize": 1015451,
+    "totalSizeLabel": "991.65 KB",
     "moduleCount": 386,
-    "generatedAt": "2026-11-17T21:13:18.845Z",
+    "generatedAt": "2026-11-23T20:24:11.170Z",
     "stages": [
       {
         "stage": "es6-folder",
-        "bytes": 1666421,
+        "bytes": 1667876,
         "humanReadableSize": "1.59 MB",
         "reductionFromBaselinePercent": 0
       },
       {
         "stage": "tree-shaken",
-        "bytes": 1017017,
-        "humanReadableSize": "993.18 KB",
+        "bytes": 1018376,
+        "humanReadableSize": "994.51 KB",
         "reductionFromBaselinePercent": 0
       },
       {
         "stage": "minified",
-        "bytes": 326702,
-        "humanReadableSize": "319.04 KB",
+        "bytes": 327141,
+        "humanReadableSize": "319.47 KB",
         "reductionFromBaselinePercent": 67.88
       },
       {
         "stage": "minified+gzip",
-        "bytes": 107087,
-        "humanReadableSize": "104.58 KB",
+        "bytes": 107247,
+        "humanReadableSize": "104.73 KB",
         "reductionFromBaselinePercent": 89.47
       }
     ],
     "tree": {
       "name": "bundle",
       "fullPath": "bundle",
-      "value": 1014092,
+      "value": 1015451,
       "children": [
         {
           "name": "src",
           "fullPath": "src",
-          "value": 609774,
+          "value": 610253,
           "children": [
             {
               "name": "state",
               "fullPath": "src/state",
-              "value": 193873,
+              "value": 193774,
               "children": [
                 {
                   "name": "selectors",
                   "fullPath": "src/state/selectors",
-                  "value": 121707,
+                  "value": 121608,
                   "children": [
                     {
                       "name": "axisSelectors.ts",
@@ -59,7 +59,7 @@
                     {
                       "name": "combiners",
                       "fullPath": "src/state/selectors/combiners",
-                      "value": 21153,
+                      "value": 21054,
                       "children": [
                         {
                           "name": "combineTooltipPayload.ts",
@@ -84,7 +84,7 @@
                         {
                           "name": "combineDisplayedStackedData.ts",
                           "fullPath": "src/state/selectors/combiners/combineDisplayedStackedData.ts",
-                          "value": 1822
+                          "value": 1723
                         },
                         {
                           "name": "combineTooltipInteractionState.ts",
@@ -452,17 +452,17 @@
             {
               "name": "util",
               "fullPath": "src/util",
-              "value": 120167,
+              "value": 120638,
               "children": [
                 {
                   "name": "scale",
                   "fullPath": "src/util/scale",
-                  "value": 15763,
+                  "value": 16234,
                   "children": [
                     {
                       "name": "getNiceTickValues.ts",
                       "fullPath": "src/util/scale/getNiceTickValues.ts",
-                      "value": 10775
+                      "value": 10767
                     },
                     {
                       "name": "createCategoricalInverse.ts",
@@ -477,12 +477,12 @@
                     {
                       "name": "util",
                       "fullPath": "src/util/scale/util",
-                      "value": 1218,
+                      "value": 1697,
                       "children": [
                         {
                           "name": "arithmetic.ts",
                           "fullPath": "src/util/scale/util/arithmetic.ts",
-                          "value": 1218
+                          "value": 1697
                         }
                       ]
                     }
@@ -863,12 +863,12 @@
             {
               "name": "animation",
               "fullPath": "src/animation",
-              "value": 32663,
+              "value": 32656,
               "children": [
                 {
                   "name": "AnimationHandle.ts",
                   "fullPath": "src/animation/AnimationHandle.ts",
-                  "value": 7992
+                  "value": 7985
                 },
                 {
                   "name": "matchBy.ts",
@@ -1026,7 +1026,7 @@
             {
               "name": "zIndex",
               "fullPath": "src/zIndex",
-              "value": 12470,
+              "value": 12584,
               "children": [
                 {
                   "name": "ZIndexLayer.tsx",
@@ -1046,7 +1046,7 @@
                 {
                   "name": "ZIndexPortal.tsx",
                   "fullPath": "src/zIndex/ZIndexPortal.tsx",
-                  "value": 1463
+                  "value": 1577
                 },
                 {
                   "name": "zIndexSelectors.ts",
@@ -1190,7 +1190,7 @@
         {
           "name": "node_modules",
           "fullPath": "node_modules",
-          "value": 403277,
+          "value": 404157,
           "children": [
             {
               "name": "@reduxjs",
@@ -2396,6 +2396,25 @@
               ]
             },
             {
+              "name": "d3-path",
+              "fullPath": "node_modules/d3-path",
+              "value": 5183,
+              "children": [
+                {
+                  "name": "dist",
+                  "fullPath": "node_modules/d3-path/dist",
+                  "value": 5183,
+                  "children": [
+                    {
+                      "name": "d3-path.mjs",
+                      "fullPath": "node_modules/d3-path/dist/d3-path.mjs",
+                      "value": 5183
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "name": "d3-interpolate",
               "fullPath": "node_modules/d3-interpolate",
               "value": 4952,
@@ -2464,25 +2483,6 @@
                       "name": "constant.js",
                       "fullPath": "node_modules/d3-interpolate/src/constant.js",
                       "value": 28
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "d3-path",
-              "fullPath": "node_modules/d3-path",
-              "value": 4303,
-              "children": [
-                {
-                  "name": "src",
-                  "fullPath": "node_modules/d3-path/src",
-                  "value": 4303,
-                  "children": [
-                    {
-                      "name": "path.js",
-                      "fullPath": "node_modules/d3-path/src/path.js",
-                      "value": 4303
                     }
                   ]
                 }
@@ -2664,55 +2664,55 @@
   },
   "sunburst": {
     "examplePath": "www/src/views/IndexView/IndexLineChart.tsx",
-    "totalSize": 1014092,
-    "totalSizeLabel": "990.32 KB",
+    "totalSize": 1015451,
+    "totalSizeLabel": "991.65 KB",
     "moduleCount": 386,
-    "generatedAt": "2026-11-17T21:13:16.922Z",
+    "generatedAt": "2026-11-23T20:24:09.330Z",
     "stages": [
       {
         "stage": "es6-folder",
-        "bytes": 1666421,
+        "bytes": 1667876,
         "humanReadableSize": "1.59 MB",
         "reductionFromBaselinePercent": 0
       },
       {
         "stage": "tree-shaken",
-        "bytes": 1017017,
-        "humanReadableSize": "993.18 KB",
+        "bytes": 1018376,
+        "humanReadableSize": "994.51 KB",
         "reductionFromBaselinePercent": 0
       },
       {
         "stage": "minified",
-        "bytes": 326702,
-        "humanReadableSize": "319.04 KB",
+        "bytes": 327141,
+        "humanReadableSize": "319.47 KB",
         "reductionFromBaselinePercent": 67.88
       },
       {
         "stage": "minified+gzip",
-        "bytes": 107087,
-        "humanReadableSize": "104.58 KB",
+        "bytes": 107247,
+        "humanReadableSize": "104.73 KB",
         "reductionFromBaselinePercent": 89.47
       }
     ],
     "tree": {
       "name": "bundle",
       "fullPath": "bundle",
-      "value": 1014092,
+      "value": 1015451,
       "children": [
         {
           "name": "src",
           "fullPath": "src",
-          "value": 609774,
+          "value": 610253,
           "children": [
             {
               "name": "state",
               "fullPath": "src/state",
-              "value": 193873,
+              "value": 193774,
               "children": [
                 {
                   "name": "selectors",
                   "fullPath": "src/state/selectors",
-                  "value": 121707,
+                  "value": 121608,
                   "children": [
                     {
                       "name": "axisSelectors.ts",
@@ -2722,7 +2722,7 @@
                     {
                       "name": "combiners",
                       "fullPath": "src/state/selectors/combiners",
-                      "value": 21153,
+                      "value": 21054,
                       "children": [
                         {
                           "name": "combineTooltipPayload.ts",
@@ -2747,7 +2747,7 @@
                         {
                           "name": "combineDisplayedStackedData.ts",
                           "fullPath": "src/state/selectors/combiners/combineDisplayedStackedData.ts",
-                          "value": 1822
+                          "value": 1723
                         },
                         {
                           "name": "combineTooltipInteractionState.ts",
@@ -3115,17 +3115,17 @@
             {
               "name": "util",
               "fullPath": "src/util",
-              "value": 120167,
+              "value": 120638,
               "children": [
                 {
                   "name": "scale",
                   "fullPath": "src/util/scale",
-                  "value": 15763,
+                  "value": 16234,
                   "children": [
                     {
                       "name": "getNiceTickValues.ts",
                       "fullPath": "src/util/scale/getNiceTickValues.ts",
-                      "value": 10775
+                      "value": 10767
                     },
                     {
                       "name": "createCategoricalInverse.ts",
@@ -3140,12 +3140,12 @@
                     {
                       "name": "util",
                       "fullPath": "src/util/scale/util",
-                      "value": 1218,
+                      "value": 1697,
                       "children": [
                         {
                           "name": "arithmetic.ts",
                           "fullPath": "src/util/scale/util/arithmetic.ts",
-                          "value": 1218
+                          "value": 1697
                         }
                       ]
                     }
@@ -3526,12 +3526,12 @@
             {
               "name": "animation",
               "fullPath": "src/animation",
-              "value": 32663,
+              "value": 32656,
               "children": [
                 {
                   "name": "AnimationHandle.ts",
                   "fullPath": "src/animation/AnimationHandle.ts",
-                  "value": 7992
+                  "value": 7985
                 },
                 {
                   "name": "matchBy.ts",
@@ -3689,7 +3689,7 @@
             {
               "name": "zIndex",
               "fullPath": "src/zIndex",
-              "value": 12470,
+              "value": 12584,
               "children": [
                 {
                   "name": "ZIndexLayer.tsx",
@@ -3709,7 +3709,7 @@
                 {
                   "name": "ZIndexPortal.tsx",
                   "fullPath": "src/zIndex/ZIndexPortal.tsx",
-                  "value": 1463
+                  "value": 1577
                 },
                 {
                   "name": "zIndexSelectors.ts",
@@ -3853,7 +3853,7 @@
         {
           "name": "node_modules",
           "fullPath": "node_modules",
-          "value": 403277,
+          "value": 404157,
           "children": [
             {
               "name": "@reduxjs",
@@ -5059,6 +5059,25 @@
               ]
             },
             {
+              "name": "d3-path",
+              "fullPath": "node_modules/d3-path",
+              "value": 5183,
+              "children": [
+                {
+                  "name": "dist",
+                  "fullPath": "node_modules/d3-path/dist",
+                  "value": 5183,
+                  "children": [
+                    {
+                      "name": "d3-path.mjs",
+                      "fullPath": "node_modules/d3-path/dist/d3-path.mjs",
+                      "value": 5183
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "name": "d3-interpolate",
               "fullPath": "node_modules/d3-interpolate",
               "value": 4952,
@@ -5127,25 +5146,6 @@
                       "name": "constant.js",
                       "fullPath": "node_modules/d3-interpolate/src/constant.js",
                       "value": 28
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "d3-path",
-              "fullPath": "node_modules/d3-path",
-              "value": 4303,
-              "children": [
-                {
-                  "name": "src",
-                  "fullPath": "node_modules/d3-path/src",
-                  "value": 4303,
-                  "children": [
-                    {
-                      "name": "path.js",
-                      "fullPath": "node_modules/d3-path/src/path.js",
-                      "value": 4303
                     }
                   ]
                 }
