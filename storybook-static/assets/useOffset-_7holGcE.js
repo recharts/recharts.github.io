@@ -1,0 +1,19 @@
+import{u as n,j as t}from"./index-Bt2J7rTB.js";import{M as s,C as p,a as h}from"./blocks-C3uZxL0i.js";import{C as m,U as r}from"./useOffset.stories-SouW1v-z.js";import"./iframe-BgD0biHC.js";import"./preload-helper-Dp1pzeXC.js";import"./index-Bl0jPA8i.js";import"./index-DuiOVJoV.js";import"./index-CndEHob8.js";import"./RechartsWrapper-BW6q89nS.js";import"./zIndexSlice-BettTads.js";import"./resolveDefaultProps-DcSrI8CX.js";import"./get-CjriyByo.js";import"./redux-toolkit.esm-CSS5ud6E.js";import"./axisSelectors-CtCD2lOa.js";import"./polarAxisSelectors-C7FtG6UM.js";import"./PolarUtils-CTnnDHZv.js";import"./diverging-CYZ0mrBK.js";import"./index--TQx7Nd3.js";import"./renderedTicksSlice-19BwiKKK.js";import"./index-CY1xdi5s.js";import"./fillDefinitions-7G4N8qkT.js";import"./ComposedChart-DpnswGVg.js";import"./CartesianChart-CFqr7SE_.js";import"./chartDataContext-DU9Ud_X3.js";import"./CategoricalChart-pPElGxeP.js";import"./Page-Cj8EiXz7.js";import"./Line-Dt6CrA7e.js";import"./getRadiusAndStrokeWidthFromDot-DlcVS9WU.js";import"./Layer-Cz3kdabl.js";import"./Curve-BrhVhlZK.js";import"./types-CBCzF0VQ.js";import"./step-CPGW8mP7.js";import"./path-BBMZd4YL.js";import"./dataEntryStyles-mkjJcSy3.js";import"./Label-Bu1i19_C.js";import"./Text-8PCdTBA4.js";import"./ZIndexLayer-DdTBldD4.js";import"./ActivePoints-DqwdTWVB.js";import"./Dot-DhdI43N1.js";import"./activeStyles-ofCSQWfI.js";import"./useAnimationId-C-wiln12.js";import"./Symbols-CCgZ9KIo.js";import"./symbol-BctooTqv.js";import"./ErrorBarContext-B1QSLP7Q.js";import"./SetGraphicalItem-5ojDuFfo.js";import"./ActiveShapeUtils-GvSpNpQ-.js";import"./useEffectiveDataKey-Caw955Ie.js";import"./XAxis-C0r0k9hP.js";import"./CartesianAxis-CwOerQ1p.js";import"./getClassNameFromUnknown-vPJFmTf3.js";import"./isBuffer-AZzsDYE7.js";import"./YAxis-hRF5PdAg.js";import"./Legend-DTIUmP6P.js";import"./getUniqPayload-Bh8niDeJ.js";import"./uniqBy-DCSufb1x.js";import"./iteratee-CvME9V76.js";import"./isArguments-yB-y1yaH.js";function o(i){const e={h1:"h1",h2:"h2",p:"p",...n(),...i.components};return t.jsxs(t.Fragment,{children:[t.jsx(e.h1,{id:"useoffset",children:"useOffset"}),`
+`,t.jsx(s,{of:m}),`
+`,t.jsx(p,{of:r,layout:"padded"}),`
+`,t.jsx(e.h2,{id:"description",children:"Description"}),`
+`,t.jsx("p",{children:"Returns the offset of the chart in pixels."}),`
+`,t.jsx("p",{children:t.jsx(e.p,{children:`Offset defines the blank space between the chart and the plot area. This blank space is occupied by supporting
+elements like axes, legends, and brushes.`})}),`
+`,t.jsx("p",{children:"The offset includes:"}),`
+`,t.jsxs("ul",{children:[t.jsx("li",{children:"Margins"}),t.jsx("li",{children:"Width and height of the axes"}),t.jsx("li",{children:"Width and height of the legend"}),t.jsx("li",{children:"Brush height"})]}),`
+`,t.jsx("p",{children:"If you are interested in the margin alone, use useMargin instead."}),`
+`,t.jsx("p",{children:t.jsx(e.p,{children:`The offset is independent of charts position on the page, meaning it does not change as the chart is scrolled or
+resized.`})}),`
+`,t.jsx("p",{children:t.jsx(e.p,{children:`It is also independent of the scale and zoom, meaning that as the user zooms in and out, the numbers will not change
+as the chart gets visually larger or smaller.`})}),`
+`,t.jsx("p",{children:t.jsxs(e.p,{children:["This hook must be used within a chart context (inside a ",t.jsx("code",{children:"<LineChart>"}),", ",t.jsx("code",{children:"<BarChart>"}),`,
+etc.). This hook returns `,t.jsx("code",{children:"undefined"})," if used outside a chart context."]})}),`
+`,t.jsx("p",{children:"Available since Recharts 3.1"}),`
+`,t.jsx(e.h2,{id:"props",children:"Props"}),`
+`,t.jsx(h,{of:r})]})}function lt(i={}){const{wrapper:e}={...n(),...i.components};return e?t.jsx(e,{...i,children:t.jsx(o,{...i})}):o(i)}export{lt as default};

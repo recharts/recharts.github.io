@@ -1,45 +1,45 @@
 {
   "treemap": {
     "examplePath": "www/src/views/IndexView/IndexLineChart.tsx",
-    "totalSize": 1018134,
-    "totalSizeLabel": "994.27 KB",
-    "moduleCount": 386,
-    "generatedAt": "2026-11-27T11:00:06.086Z",
+    "totalSize": 1026477,
+    "totalSizeLabel": "1002.42 KB",
+    "moduleCount": 389,
+    "generatedAt": "2026-11-29T12:50:34.156Z",
     "stages": [
       {
         "stage": "es6-folder",
-        "bytes": 1672489,
+        "bytes": 1677435,
         "humanReadableSize": "1.60 MB",
         "reductionFromBaselinePercent": 0
       },
       {
         "stage": "tree-shaken",
-        "bytes": 1021059,
-        "humanReadableSize": "997.13 KB",
+        "bytes": 1029408,
+        "humanReadableSize": "1005.28 KB",
         "reductionFromBaselinePercent": 0
       },
       {
         "stage": "minified",
-        "bytes": 327223,
-        "humanReadableSize": "319.55 KB",
-        "reductionFromBaselinePercent": 67.95
+        "bytes": 329272,
+        "humanReadableSize": "321.55 KB",
+        "reductionFromBaselinePercent": 68.01
       },
       {
         "stage": "minified+gzip",
-        "bytes": 107277,
-        "humanReadableSize": "104.76 KB",
+        "bytes": 108221,
+        "humanReadableSize": "105.68 KB",
         "reductionFromBaselinePercent": 89.49
       }
     ],
     "tree": {
       "name": "bundle",
       "fullPath": "bundle",
-      "value": 1018134,
+      "value": 1026477,
       "children": [
         {
           "name": "src",
           "fullPath": "src",
-          "value": 613179,
+          "value": 616411,
           "children": [
             {
               "name": "state",
@@ -452,12 +452,12 @@
             {
               "name": "util",
               "fullPath": "src/util",
-              "value": 122755,
+              "value": 126304,
               "children": [
                 {
                   "name": "scale",
                   "fullPath": "src/util/scale",
-                  "value": 16234,
+                  "value": 16385,
                   "children": [
                     {
                       "name": "getNiceTickValues.ts",
@@ -467,7 +467,7 @@
                     {
                       "name": "createCategoricalInverse.ts",
                       "fullPath": "src/util/scale/createCategoricalInverse.ts",
-                      "value": 1964
+                      "value": 2115
                     },
                     {
                       "name": "RechartsScale.ts",
@@ -521,9 +521,19 @@
                   "value": 6694
                 },
                 {
+                  "name": "useElementSize.ts",
+                  "fullPath": "src/util/useElementSize.ts",
+                  "value": 6555
+                },
+                {
                   "name": "getActiveCoordinate.ts",
                   "fullPath": "src/util/getActiveCoordinate.ts",
                   "value": 5637
+                },
+                {
+                  "name": "ReduceCSSCalc.ts",
+                  "fullPath": "src/util/ReduceCSSCalc.ts",
+                  "value": 5366
                 },
                 {
                   "name": "propsAreEqual.ts",
@@ -534,11 +544,6 @@
                   "name": "DataUtils.ts",
                   "fullPath": "src/util/DataUtils.ts",
                   "value": 5220
-                },
-                {
-                  "name": "ReduceCSSCalc.ts",
-                  "fullPath": "src/util/ReduceCSSCalc.ts",
-                  "value": 5145
                 },
                 {
                   "name": "resolveDefaultProps.tsx",
@@ -554,11 +559,6 @@
                   "name": "types.ts",
                   "fullPath": "src/util/types.ts",
                   "value": 4033
-                },
-                {
-                  "name": "useElementOffset.ts",
-                  "fullPath": "src/util/useElementOffset.ts",
-                  "value": 3378
                 },
                 {
                   "name": "excludeEventProps.ts",
@@ -816,7 +816,7 @@
             {
               "name": "component",
               "fullPath": "src/component",
-              "value": 66535,
+              "value": 66788,
               "children": [
                 {
                   "name": "Text.tsx",
@@ -836,7 +836,7 @@
                 {
                   "name": "Legend.tsx",
                   "fullPath": "src/component/Legend.tsx",
-                  "value": 8379
+                  "value": 8632
                 },
                 {
                   "name": "LabelList.tsx",
@@ -868,7 +868,7 @@
             {
               "name": "animation",
               "fullPath": "src/animation",
-              "value": 32656,
+              "value": 32627,
               "children": [
                 {
                   "name": "AnimationHandle.ts",
@@ -878,7 +878,7 @@
                 {
                   "name": "matchBy.ts",
                   "fullPath": "src/animation/matchBy.ts",
-                  "value": 5919
+                  "value": 5890
                 },
                 {
                   "name": "easing.ts",
@@ -977,12 +977,12 @@
             {
               "name": "chart",
               "fullPath": "src/chart",
-              "value": 16852,
+              "value": 16311,
               "children": [
                 {
                   "name": "RechartsWrapper.tsx",
                   "fullPath": "src/chart/RechartsWrapper.tsx",
-                  "value": 12480
+                  "value": 11939
                 },
                 {
                   "name": "CartesianChart.tsx",
@@ -1195,7 +1195,7 @@
         {
           "name": "node_modules",
           "fullPath": "node_modules",
-          "value": 403914,
+          "value": 409025,
           "children": [
             {
               "name": "@reduxjs",
@@ -1252,17 +1252,17 @@
             {
               "name": "es-toolkit",
               "fullPath": "node_modules/es-toolkit",
-              "value": 62028,
+              "value": 67139,
               "children": [
                 {
                   "name": "dist",
                   "fullPath": "node_modules/es-toolkit/dist",
-                  "value": 62028,
+                  "value": 67139,
                   "children": [
                     {
                       "name": "compat",
                       "fullPath": "node_modules/es-toolkit/dist/compat",
-                      "value": 38047,
+                      "value": 40496,
                       "children": [
                         {
                           "name": "predicate",
@@ -1465,6 +1465,23 @@
                           ]
                         },
                         {
+                          "name": "function",
+                          "fullPath": "node_modules/es-toolkit/dist/compat/function",
+                          "value": 2449,
+                          "children": [
+                            {
+                              "name": "throttle.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/function/throttle.mjs",
+                              "value": 1453
+                            },
+                            {
+                              "name": "debounce.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/function/debounce.mjs",
+                              "value": 996
+                            }
+                          ]
+                        },
+                        {
                           "name": "math",
                           "fullPath": "node_modules/es-toolkit/dist/compat/math",
                           "value": 1045,
@@ -1538,27 +1555,15 @@
                       ]
                     },
                     {
-                      "name": "array",
-                      "fullPath": "node_modules/es-toolkit/dist/array",
-                      "value": 2164,
-                      "children": [
-                        {
-                          "name": "uniqBy.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/array/uniqBy.mjs",
-                          "value": 1199
-                        },
-                        {
-                          "name": "flatten.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/array/flatten.mjs",
-                          "value": 965
-                        }
-                      ]
-                    },
-                    {
                       "name": "function",
                       "fullPath": "node_modules/es-toolkit/dist/function",
-                      "value": 2024,
+                      "value": 4686,
                       "children": [
+                        {
+                          "name": "debounce.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/function/debounce.mjs",
+                          "value": 2662
+                        },
                         {
                           "name": "once.mjs",
                           "fullPath": "node_modules/es-toolkit/dist/function/once.mjs",
@@ -1578,6 +1583,23 @@
                           "name": "noop.mjs",
                           "fullPath": "node_modules/es-toolkit/dist/function/noop.mjs",
                           "value": 250
+                        }
+                      ]
+                    },
+                    {
+                      "name": "array",
+                      "fullPath": "node_modules/es-toolkit/dist/array",
+                      "value": 2164,
+                      "children": [
+                        {
+                          "name": "uniqBy.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/array/uniqBy.mjs",
+                          "value": 1199
+                        },
+                        {
+                          "name": "flatten.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/array/flatten.mjs",
+                          "value": 965
                         }
                       ]
                     },
@@ -2650,45 +2672,45 @@
   },
   "sunburst": {
     "examplePath": "www/src/views/IndexView/IndexLineChart.tsx",
-    "totalSize": 1018134,
-    "totalSizeLabel": "994.27 KB",
-    "moduleCount": 386,
-    "generatedAt": "2026-11-27T11:00:08.094Z",
+    "totalSize": 1026477,
+    "totalSizeLabel": "1002.42 KB",
+    "moduleCount": 389,
+    "generatedAt": "2026-11-29T12:50:35.856Z",
     "stages": [
       {
         "stage": "es6-folder",
-        "bytes": 1672489,
+        "bytes": 1677435,
         "humanReadableSize": "1.60 MB",
         "reductionFromBaselinePercent": 0
       },
       {
         "stage": "tree-shaken",
-        "bytes": 1021059,
-        "humanReadableSize": "997.13 KB",
+        "bytes": 1029408,
+        "humanReadableSize": "1005.28 KB",
         "reductionFromBaselinePercent": 0
       },
       {
         "stage": "minified",
-        "bytes": 327223,
-        "humanReadableSize": "319.55 KB",
-        "reductionFromBaselinePercent": 67.95
+        "bytes": 329272,
+        "humanReadableSize": "321.55 KB",
+        "reductionFromBaselinePercent": 68.01
       },
       {
         "stage": "minified+gzip",
-        "bytes": 107277,
-        "humanReadableSize": "104.76 KB",
+        "bytes": 108221,
+        "humanReadableSize": "105.68 KB",
         "reductionFromBaselinePercent": 89.49
       }
     ],
     "tree": {
       "name": "bundle",
       "fullPath": "bundle",
-      "value": 1018134,
+      "value": 1026477,
       "children": [
         {
           "name": "src",
           "fullPath": "src",
-          "value": 613179,
+          "value": 616411,
           "children": [
             {
               "name": "state",
@@ -3101,12 +3123,12 @@
             {
               "name": "util",
               "fullPath": "src/util",
-              "value": 122755,
+              "value": 126304,
               "children": [
                 {
                   "name": "scale",
                   "fullPath": "src/util/scale",
-                  "value": 16234,
+                  "value": 16385,
                   "children": [
                     {
                       "name": "getNiceTickValues.ts",
@@ -3116,7 +3138,7 @@
                     {
                       "name": "createCategoricalInverse.ts",
                       "fullPath": "src/util/scale/createCategoricalInverse.ts",
-                      "value": 1964
+                      "value": 2115
                     },
                     {
                       "name": "RechartsScale.ts",
@@ -3170,9 +3192,19 @@
                   "value": 6694
                 },
                 {
+                  "name": "useElementSize.ts",
+                  "fullPath": "src/util/useElementSize.ts",
+                  "value": 6555
+                },
+                {
                   "name": "getActiveCoordinate.ts",
                   "fullPath": "src/util/getActiveCoordinate.ts",
                   "value": 5637
+                },
+                {
+                  "name": "ReduceCSSCalc.ts",
+                  "fullPath": "src/util/ReduceCSSCalc.ts",
+                  "value": 5366
                 },
                 {
                   "name": "propsAreEqual.ts",
@@ -3183,11 +3215,6 @@
                   "name": "DataUtils.ts",
                   "fullPath": "src/util/DataUtils.ts",
                   "value": 5220
-                },
-                {
-                  "name": "ReduceCSSCalc.ts",
-                  "fullPath": "src/util/ReduceCSSCalc.ts",
-                  "value": 5145
                 },
                 {
                   "name": "resolveDefaultProps.tsx",
@@ -3203,11 +3230,6 @@
                   "name": "types.ts",
                   "fullPath": "src/util/types.ts",
                   "value": 4033
-                },
-                {
-                  "name": "useElementOffset.ts",
-                  "fullPath": "src/util/useElementOffset.ts",
-                  "value": 3378
                 },
                 {
                   "name": "excludeEventProps.ts",
@@ -3465,7 +3487,7 @@
             {
               "name": "component",
               "fullPath": "src/component",
-              "value": 66535,
+              "value": 66788,
               "children": [
                 {
                   "name": "Text.tsx",
@@ -3485,7 +3507,7 @@
                 {
                   "name": "Legend.tsx",
                   "fullPath": "src/component/Legend.tsx",
-                  "value": 8379
+                  "value": 8632
                 },
                 {
                   "name": "LabelList.tsx",
@@ -3517,7 +3539,7 @@
             {
               "name": "animation",
               "fullPath": "src/animation",
-              "value": 32656,
+              "value": 32627,
               "children": [
                 {
                   "name": "AnimationHandle.ts",
@@ -3527,7 +3549,7 @@
                 {
                   "name": "matchBy.ts",
                   "fullPath": "src/animation/matchBy.ts",
-                  "value": 5919
+                  "value": 5890
                 },
                 {
                   "name": "easing.ts",
@@ -3626,12 +3648,12 @@
             {
               "name": "chart",
               "fullPath": "src/chart",
-              "value": 16852,
+              "value": 16311,
               "children": [
                 {
                   "name": "RechartsWrapper.tsx",
                   "fullPath": "src/chart/RechartsWrapper.tsx",
-                  "value": 12480
+                  "value": 11939
                 },
                 {
                   "name": "CartesianChart.tsx",
@@ -3844,7 +3866,7 @@
         {
           "name": "node_modules",
           "fullPath": "node_modules",
-          "value": 403914,
+          "value": 409025,
           "children": [
             {
               "name": "@reduxjs",
@@ -3901,17 +3923,17 @@
             {
               "name": "es-toolkit",
               "fullPath": "node_modules/es-toolkit",
-              "value": 62028,
+              "value": 67139,
               "children": [
                 {
                   "name": "dist",
                   "fullPath": "node_modules/es-toolkit/dist",
-                  "value": 62028,
+                  "value": 67139,
                   "children": [
                     {
                       "name": "compat",
                       "fullPath": "node_modules/es-toolkit/dist/compat",
-                      "value": 38047,
+                      "value": 40496,
                       "children": [
                         {
                           "name": "predicate",
@@ -4114,6 +4136,23 @@
                           ]
                         },
                         {
+                          "name": "function",
+                          "fullPath": "node_modules/es-toolkit/dist/compat/function",
+                          "value": 2449,
+                          "children": [
+                            {
+                              "name": "throttle.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/function/throttle.mjs",
+                              "value": 1453
+                            },
+                            {
+                              "name": "debounce.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/function/debounce.mjs",
+                              "value": 996
+                            }
+                          ]
+                        },
+                        {
                           "name": "math",
                           "fullPath": "node_modules/es-toolkit/dist/compat/math",
                           "value": 1045,
@@ -4187,27 +4226,15 @@
                       ]
                     },
                     {
-                      "name": "array",
-                      "fullPath": "node_modules/es-toolkit/dist/array",
-                      "value": 2164,
-                      "children": [
-                        {
-                          "name": "uniqBy.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/array/uniqBy.mjs",
-                          "value": 1199
-                        },
-                        {
-                          "name": "flatten.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/array/flatten.mjs",
-                          "value": 965
-                        }
-                      ]
-                    },
-                    {
                       "name": "function",
                       "fullPath": "node_modules/es-toolkit/dist/function",
-                      "value": 2024,
+                      "value": 4686,
                       "children": [
+                        {
+                          "name": "debounce.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/function/debounce.mjs",
+                          "value": 2662
+                        },
                         {
                           "name": "once.mjs",
                           "fullPath": "node_modules/es-toolkit/dist/function/once.mjs",
@@ -4227,6 +4254,23 @@
                           "name": "noop.mjs",
                           "fullPath": "node_modules/es-toolkit/dist/function/noop.mjs",
                           "value": 250
+                        }
+                      ]
+                    },
+                    {
+                      "name": "array",
+                      "fullPath": "node_modules/es-toolkit/dist/array",
+                      "value": 2164,
+                      "children": [
+                        {
+                          "name": "uniqBy.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/array/uniqBy.mjs",
+                          "value": 1199
+                        },
+                        {
+                          "name": "flatten.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/array/flatten.mjs",
+                          "value": 965
                         }
                       ]
                     },
